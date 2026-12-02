@@ -1,4 +1,4 @@
-/* Nintendo — interações progressivas e sem dependências além do Bootstrap. */
+
 "use strict";
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
   setupContactForm();
 });
 
-/** Fecha o menu responsivo após a seleção de uma âncora. */
+
 function setupMobileNavigation() {
   const menu = document.getElementById("menuPrincipal");
   if (!menu || typeof bootstrap === "undefined") return;
@@ -25,7 +25,7 @@ function setupMobileNavigation() {
   });
 }
 
-/** Portfólio filtrável; dados resumidos e imagens relacionados ao item exibido. */
+
 function setupPortfolio() {
   const grid = document.getElementById("portfolioGrid");
   const filterButtons = Array.from(document.querySelectorAll(".filter-btn"));
